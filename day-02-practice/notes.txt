@@ -1,0 +1,2 @@
+Today I am learning Linux file commands
+This is my Day 2 Devops practice
